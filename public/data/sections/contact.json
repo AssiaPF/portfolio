@@ -36,9 +36,9 @@
 
             "items": [
                 {
-                    "value": "+212 20523891",
+                    "value": "+212 771931266",
                     "links": [
-                        {"href": "tel:+212 20523891"}
+                        {"href": "tel:+212 771931266"}
                     ],
                     "icon": {
                         "img": null,
@@ -54,9 +54,9 @@
                 },
 
                 {
-                    "value": "yasmineboujnah07@email.com",
+                    "value": "zouiouigassia@gmail.com",
                     "links": [
-                        {"href": "mailto:yasmineboujnah07@email.com"}
+                        {"href": "mailto:zouiouigassia@gmail.com"}
                     ],
                     "icon": {
                         "img": null,
@@ -70,9 +70,9 @@
                 },
 
                 {
-                    "value": "Yasmine Boujnah",
+                    "value": "Assia Zouiouig ",
                     "links": [
-                        {"href": "https://www.linkedin.com/in/yasmine-boujnah"}
+                        {"href": "www.linkedin.com/in/assia-zouiouig-ba96a3251"}
                     ],
                     "icon": {
                         "img": null,
@@ -84,33 +84,20 @@
                     }
                 },
 
-                {
-                    "value": "@vaneeellopeee",
-                    "links": [
-                        {"href": "https://www.instagram.com/vaneeellopeee/"}
-                    ],
-                    "icon": {
-                        "img": null,
-                        "fa": "fa-brands fa-instagram",
-                        "faColors": {"bg": null, "fill": null}
-                    },
-                    "locales": {
-                        "en": {"title": "Instagram"}
-                    }
-                },
+               
 
                 {
-                    "value": "@YasmineBoujnah",
+                    "value": "@giselle.pf016",
                     "links": [
-                        {"href": "https://github.com/YasmineBoujnah"}
+                        {"href": "https://gitlab.com/giselle.pf016"}
                     ],
                     "icon": {
                         "img": null,
-                        "fa": "fa-brands fa-github",
+                        "fa": "fa-brands fa-gitlab",
                         "faColors": {"bg": null, "fill": null}
                     },
                     "locales": {
-                        "en": {"title": "Github"}
+                        "en": {"title": "Gitlab"}
                     }
                 }
             ]

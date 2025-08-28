@@ -41,48 +41,48 @@ $loader-background-color: #111111;
 
 /** COLORS - dark theme palette **/
 :root {
-    --theme-main: #111111;
-    --theme-main-2: #1A1A1A;
-    --theme-main-3: #1C1C1C;
-    --theme-main-4: #1f1f1f;
+    --theme-main: #F2F0E6; /* Alabaster - Main background */
+    --theme-main-2: #E0E0E0; /* Lighter gray for secondary elements */
+    --theme-main-3: #D8D8D8; /* Another light gray */
+    --theme-main-4: #CCCCCC; /* Slightly darker light gray */
 
-    --theme-secondary: #EEEEEE;
-    --theme-secondary-2: #D1D1D1;
-    --theme-secondary-3: #bbbbbb;
-    --theme-secondary-4: #cdc9c9;
+    --theme-secondary: #111111; /* Dark text for contrast */
+    --theme-secondary-2: #2A2A2A; /* Slightly lighter dark text */
+    --theme-secondary-3: #444444; /* Medium dark gray */
+    --theme-secondary-4: #555555; /* Slightly lighter medium dark gray */
 
-    --theme-soft: #000000;
-    --theme-soft-2: #000000;
-    --theme-soft-3: #252525;
+    --theme-soft: #FFFFFF; /* Pure white for elements that should be lightest */
+    --theme-soft-2: #F8F8F8; /* Very light gray */
+    --theme-soft-3: #EFEFEF; /* Another very light gray */
 
-    --theme-highlight: #9dff8e;
-    --theme-highlight-2: #b5ffa9;
-    --theme-highlight-3: #d5fdcd;
+    --theme-highlight: #007bff; /* A standard blue for highlights - can be changed */
+    --theme-highlight-2: #66b5ff;
+    --theme-highlight-3: #B3D9FF;
 
-    --theme-dark: #101010;
+    --theme-dark: #101010; /* Still dark for text/borders that need high contrast */
     --theme-dark-opacity: rgba(16, 16, 16, 0.2);
-    --theme-muted: #6c757d;
-    --theme-white: #EEE;
+    --theme-muted: #6c757d; /* Standard muted gray */
+    --theme-white: #111; /* Now represents dark text/elements against a light background */
 
-    --theme-bg: url('/images/css/bg-dark.png');
-    --theme-bg-color: #1C1C1C;
-    --theme-section-background: #01250f;
-    --theme-section-background-opacity: rgba(26, 26, 26, 0.86);
-    --theme-tag-color: #324f2f;
-    --theme-box-shadow: none;
+    --theme-bg: none; /* No background image for a clean alabaster look, or you can specify a light one */
+    --theme-bg-color: #F2F0E6; /* Alabaster background color */
+    --theme-section-background: #EFEFEF; /* Light background for sections */
+    --theme-section-background-opacity: rgba(242, 240, 230, 0.86); /* Alabaster with opacity */
+    --theme-tag-color: #D4D4D4; /* Light tag color */
+    --theme-box-shadow: 0px 2px 5px rgba(0,0,0,0.1); /* Adding a subtle shadow for light themes */
 
-    --theme-nav-background: #01250f;
-    --theme-nav-background-disabled: #181818;
-    --theme-nav-secondary: #EEEEEE;
-    --theme-nav-light: #1f2022;
-    --theme-nav-highlight: #9dff8e;
-    --theme-nav-selected: #232526;
+    --theme-nav-background: #F2F0E6; /* Alabaster for navigation */
+    --theme-nav-background-disabled: #E0E0E0;
+    --theme-nav-secondary: #111111; /* Dark text for navigation */
+    --theme-nav-light: #F8F8F8; /* Light navigation elements */
+    --theme-nav-highlight: #007bff; /* Blue highlight for nav */
+    --theme-nav-selected: #D8D8D8; /* Selected nav item background */
 
-    --theme-scrollbar-track: #111111;
-    --theme-scrollbar-thumb: #32343a;
-    --theme-chart-borders: #e7f6e3;
+    --theme-scrollbar-track: #E0E0E0; /* Light scrollbar track */
+    --theme-scrollbar-thumb: #A0A0A0; /* Medium gray scrollbar thumb */
+    --theme-chart-borders: #CCCCCC; /* Light chart borders */
 
-    --theme-danger: #730808;
+    --theme-danger: #CC0000; /* Red for danger */
 }
 
 /** COLORS - light theme palette **/

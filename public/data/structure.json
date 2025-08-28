@@ -22,12 +22,7 @@
         },
 
 
-        {
-            "id": "achievements",
-            "categoryId": "showcase",
-            "jsonPath": "/data/sections/achievements.json",
-            "faIcon": "images/logo/bottle.png"
-        },
+      
         
         {
             "id": "contact",

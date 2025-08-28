@@ -192,23 +192,7 @@
                         }
                     }
                 },
-                {
-                    "icon": {
-                        "img": null,
-                        "fa": "fa-brands fa-java",
-                        "faColors": {"bg": "#007396", "fill": "#EEE"}
-                    },
-                    "value": 90,
-                    "dates": {
-                        "start": "10/09/2022"
-                    },
-                    "locales": {
-                        "en": {
-                            "title": "Java",
-                            "info": null
-                        }
-                    }
-                },
+              
                 {
                     "icon": {
                         "img": null,
@@ -500,39 +484,9 @@
                             "tags": ["중급"]
                         }
                     }
-                },
-
-                {
-                    "icon": {
-                        "img": "images/flags/al.png",
-                        "fa": null,
-                        "faColors": { "bg": null, "fill": null }
-                    },
-                    "value": null,
-                    "dates": { "start": null },
-                    "locales": {
-                        "en": {
-                            "title": "German",
-                            "info": "Basic understanding of german; learning and improving.",
-                            "tags": ["Basic"]
-                        },
-                        "es": {
-                            "title": "alemana",
-                            "info": "Comprensión básica del alemán; aprendiendo y mejorando.",
-                            "tags": ["Básico"]
-                        },
-                        "fr": {
-                            "title": "allemand",
-                            "info": "Compréhension de base de l'allemand ; apprentissage et amélioration.",
-                            "tags": ["Basique"]
-                        },
-                        "ko": {
-                            "title": "독일 사람",
-                            "info": "독일어에 대한 기본적인 이해를 배우고 향상시킵니다.",
-                            "tags": ["기초"]
-                        }
-                    }
                 }
+
+            
             ]
         }
     ]

@@ -4,29 +4,24 @@
             "title": "Welcome!",
             "title_menu": "About me",
             "title_long_prefix": "Hello...",
-            "title_long": "I'm **Yasmine Boujnah!**"
+            "title_long": "I'm **Assia Zouiouig !**"
         },
 
         "es": {
             "title": "¡Saludos!",
             "title_menu": "Sobre mí",
             "title_long_prefix": "Hola...",
-            "title_long": "Soy **Yasmine Boujnah!**"
+            "title_long": "Soy **Assia Zouiouig !**"
         },
 
         "fr": {
             "title": "Salut !",
             "title_menu": "À propos",
             "title_long_prefix": "Salut...",
-            "title_long": "Je suis **Yasmine Boujnah!**"
-        },
-
-        "ko": {
-            "title": "환영합니다!",
-            "title_menu": "소개",
-            "title_long_prefix": "안녕하세요...",
-            "title_long": "저는 **Yasmine Boujnah** 입니다!"
+            "title_long": "Je suis **Assia Zouiouig **"
         }
+
+       
     },
 
     "articles": [
@@ -57,9 +52,9 @@
                     }
                 },
                 {
-                    "value": "yasmineboujnah07@gmail.com",
+                    "value": "zouiouigassia@gmail.com",
                     "links": [
-                        {"href": "mailto:yasmineboujnah07@email.com"}
+                        {"href": "mailto:zouiouigassia@gmail.com"}
                     ],
                     "icon": {
                         "img": null,
@@ -68,9 +63,9 @@
                     }
                 },
                 {
-                    "value": "@YasmineBoujnah",
+                    "value": "Assia-zouiouig",
                     "links": [
-                        {"href": "https://github.com/YasmineBoujnah"}
+                        {"href": "https://github.com/AssiaPF/Assia-zouiouig"}
                     ],
                     "icon": {
                         "img": null,
@@ -100,9 +95,9 @@
                         "faColors": {"bg": null, "fill": null}
                     },
                     "locales": {
-                        "en": {"text": "<p>I am a young Moroccan woman aged 20, currently in my second year of a technician specializing in Full-stack development. I am innovative, versatile and passionate about new technologies, whether it is backend, frontend, machine learning, cloud or DevOps.</p><p>This diverse background gives me the flexibility to adapt to a wide range of project needs.</p><p>I look forward to collaborating <b>with you!</b>"},
-                        "es": {"text": "<p>Soy un joven marroquí de 20 años, actualmente en segundo año. tecnico especializado en desarrollo Pila completa. Soy innovador, versatil y apasionado por las noticias tecnologías, ya sean backend, interfaz, aprendizaje automático, nube o DevOps.</p><p>Este variado historial me permite adaptarme a una amplia gama de necesidades de proyectos.</p><p>¡Espero con interés colaborar <b>contigo!</b></p>"},
-                        "fr": {"text": "<p>Je suis une jeune Marocaine âgée de 20 ans, actuellement en deuxième année de technicien spécialisée en développement Full-stack. Je suis innovante, polyvalente et passionnée par les nouvelles technologies, qu'il s'agisse de backend, de frontend, de machine learning, de cloud ou de DevOps.</p><p>Ce parcours diversifié me permet de m'adapter à une large gamme de besoins de projets.</p><p>Je suis impatient de collaborer <b>avec vous !</b></p>"},
+                        "en": {"text": "<p>Passionate Full Stack Developer with expertise in both front-end and back-end. Strong in problem-solving, designing interactive interfaces, and managing projects within a team. I am currently seeking an internship or a job opportunity  to apply my skills and contribute to innovative projects in a stimulating and collaborative environment..</p><p>I look forward to collaborating <b>with you!</b>"},
+                        "es": {"text": "<p>Desarrolladora Full Stack apasionada, con experiencia en front-end y back-end. Fuerte en la resolución de problemas, en el diseño de interfaces interactivas y en la gestión de proyectos en equipo. Actualmente, estoy en búsqueda de una práctica profesional o un empleo , con el fin de poner en práctica mis competencias y contribuir a proyectos innovadores en un entorno estimulante y colaborativo.</p><p>¡Espero con interés colaborar <b>contigo!</b></p>"},
+"fr": {"text": "<p>Développeuse Full Stack passionnée, avec une expertise en front-end et back-end. Forte en résolution de problèmes, en conception d’interfaces interactives et en gestion de projets en équipe. Actuellement, je suis à la recherche d’un stage ou d’un emploi , afin de mettre mes compétences en pratique et contribuer à des projets innovants au sein d’un environnement stimulant et collaboratif.</p><p>Je suis impatient de collaborer <b>avec vous !</b></p>"},
                         "ko": {"text": "<p>저는 20세의 젊은 모로코 사람이고 현재 2학년입니다. 개발 전문 기술자 풀스택. 나는 혁신적이고 다재다능합니다. 그리고 뉴스에 대한 열정 기술, 백엔드 여부, 프론트엔드, 머신러닝, 클라우드 또는 DevOps.</p><p>이 다양한 배경 덕분에 프로젝트의 다양한 요구에 유연하게 대처할 수 있습니다.</p><p><b>당신과 협업</b>하기를 기대하고 있습니다!</p>"}
                     }
                 }

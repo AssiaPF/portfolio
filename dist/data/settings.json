@@ -5,13 +5,13 @@
 
     "preloader": {
         "enabled": true,
-        "title": "<b>Yasmine Boujnah </b> Portfolio",
-        "subtitle": "by Yasmine Boujnah"
+        "title": "<b>Assia Zouiouig </b> Portfolio",
+        "subtitle": "by Assia Zouiouig "
     },
 
     "profile": {
-        "name": "Yasmine Boujnah",
-        "stylizedName": "<strong>Yasmine **Boujnah**</strong>",
+        "name": "Assia Zouiouig ",
+        "stylizedName": "<strong>Assia **Zouiouig**</strong>",
         "logoUrl": "images/logo/3d.png",
         "profilePictureUrl": "images/pictures/avatar.jpg",
 
